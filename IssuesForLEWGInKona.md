@@ -1,10 +1,10 @@
-# Issue #225: Consider operator+= for const_buffer and mutable_buffer
+# Issue 225: Consider operator+= for const_buffer and mutable_buffer
 
 https://github.com/chriskohlhoff/asio-tr2/issues/225
 
 Marshall implemented this in his own implementation. Jonathan Wakely and Chris Kohlhoff both (independently) wished it was there when testing out Jon's implementation.
 
-One LWG member didn't like that +/+= were saturating. `string_view` uses the name remove_prefix for the same concept.
+One LWG member didn't like that +/+= were saturating. `string_view` uses the name `remove_prefix` for the same concept.
 
 # Issue 224: Consider SFINAE-enabling associators
 
@@ -16,4 +16,4 @@ Of the three main customisation points `async_result`, `associated_executor` and
 
 https://github.com/chriskohlhoff/asio-tr2/issues/201
 
-Executor objects are shallow and copyable, so it may make sense for the context() member to be const-qualified. It's a similar relationship to that between polymorphic_allocator and memory_resource.
+Executor objects are shallow and copyable, so it may make sense for the `context()` member to be const-qualified. It's a similar relationship to that between `polymorphic_allocator` and `memory_resource`.
