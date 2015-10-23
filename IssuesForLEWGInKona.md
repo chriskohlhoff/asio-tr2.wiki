@@ -6,3 +6,6 @@ Marshall implemented this in his own implementation. Jonathan Wakely and Chris K
 
 One LWG member didn't like that +/+= were saturating. `string_view` uses the name remove_prefix for the same concept.
 
+# Issue 224: Consider SFINAE-enabling associators
+
+Of the three main customisation points `async_result`, `associated_executor` and `associated_allocator`, only `async_result` has a `class = void` template parameter. Some LWG members strongly disliked this, and in the interest of consistency it may be best if either `async_result` loses it or the other two gain it.
